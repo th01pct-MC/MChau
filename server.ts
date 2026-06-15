@@ -8,11 +8,6 @@ import path from 'path';
 import fs from 'fs';
 import { createServer as createViteServer } from 'vite';
 import multer from 'multer';
-import { fileURLToPath } from 'url';
-
-// Define __dirname in ESM
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
 
 // Import types and data
 import { UserRole, VisibilityType, ResourceTypeKey } from './src/types.js';

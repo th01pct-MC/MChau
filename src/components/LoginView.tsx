@@ -16,28 +16,6 @@ export default function LoginView({ onLoginSuccess }: LoginViewProps) {
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
 
-  const handleQuickLogin = async (selectedEmail: string) => {
-    setLoading(true);
-    setError('');
-    try {
-      const response = await fetch('/api/auth/login', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: selectedEmail, password: '123' })
-      });
-      const data = await response.json();
-      if (response.ok) {
-        onLoginSuccess(data);
-      } else {
-        setError(data.error || 'Đăng nhập không thành công');
-      }
-    } catch (err) {
-      setError('Lỗi kết nối cơ sở dữ liệu. Vui lòng kiểm tra máy chủ.');
-    } finally {
-      setLoading(false);
-    }
-  };
-
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!email) {
@@ -159,58 +137,6 @@ export default function LoginView({ onLoginSuccess }: LoginViewProps) {
               </button>
             </div>
           </form>
-
-          <div className="mt-6">
-            <div className="relative">
-              <div className="absolute inset-0 flex items-center">
-                <div className="w-full border-t border-slate-100" />
-              </div>
-              <div className="relative flex justify-center text-xs uppercase font-semibold">
-                <span className="bg-white px-3 text-slate-400 tracking-wider">Tài khoản trải nghiệm nhanh</span>
-              </div>
-            </div>
-
-            <div className="mt-4 space-y-2">
-              <button
-                type="button"
-                id="btn-login-admin"
-                onClick={() => handleQuickLogin('th01pct@gmail.com')}
-                className="w-full flex items-center justify-between px-4 py-2 border border-blue-100 bg-blue-50/50 hover:bg-blue-50 text-blue-800 rounded-xl text-xs font-semibold transition-colors cursor-pointer"
-              >
-                <span className="flex items-center">
-                  <span className="h-2 w-2 rounded-full bg-blue-600 mr-2"></span>
-                  GV. Hà Thị Minh Châu (Quản trị viên)
-                </span>
-                <span className="text-slate-400 text-[10px]">Mật khẩu: 123</span>
-              </button>
-
-              <button
-                type="button"
-                id="btn-login-teacher"
-                onClick={() => handleQuickLogin('dung.nt@thpt.edu.vn')}
-                className="w-full flex items-center justify-between px-4 py-2 border border-slate-100 bg-slate-50 hover:bg-slate-100/80 text-slate-800 rounded-xl text-xs font-semibold transition-colors cursor-pointer"
-              >
-                <span className="flex items-center">
-                  <span className="h-2 w-2 rounded-full bg-emerald-500 mr-2"></span>
-                  GV. Nguyễn Tấn Dũng (Giáo viên)
-                </span>
-                <span className="text-slate-400 text-[10px]">Mật khẩu: 123</span>
-              </button>
-
-              <button
-                type="button"
-                id="btn-login-student"
-                onClick={() => handleQuickLogin('student@thpt.edu.vn')}
-                className="w-full flex items-center justify-between px-4 py-2 border border-slate-100 bg-slate-50 hover:bg-slate-100/80 text-slate-800 rounded-xl text-xs font-semibold transition-colors cursor-pointer"
-              >
-                <span className="flex items-center">
-                  <span className="h-2 w-2 rounded-full bg-amber-500 mr-2"></span>
-                  Học sinh Tin học (Chỉ xem/tải tài liệu)
-                </span>
-                <span className="text-slate-400 text-[10px]">Mật khẩu: 123</span>
-              </button>
-            </div>
-          </div>
         </div>
 
         {/* Branding badge */}
