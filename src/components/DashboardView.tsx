@@ -83,8 +83,8 @@ export default function DashboardView({ resources, user, onNavigate, onViewResou
             <Sparkles className="h-3.5 w-3.5" />
             <span>Thư viện Học liệu số Chuyển đổi số Trường học</span>
           </div>
-          <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight">
-            Xin chào, {user.fullName}!
+          <h2 className="text-2xl md:text-3.5xl font-black font-display tracking-tight leading-none">
+            Xin chào, {user.fullName}! 👋
           </h2>
           <p className="mt-2.5 text-slate-300 text-sm md:text-base leading-relaxed tracking-wide">
             Chào mừng bạn đến với kho học liệu điện tử đầy đủ nhất của Bộ môn Tin học THPT. 

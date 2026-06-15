@@ -52,8 +52,8 @@ export default function Navbar({ user, onLogout, searchTerm, onSearchChange, onN
       </div>
 
       <div className="hidden md:flex flex-col select-none">
-        <span className="text-xs text-slate-400 font-semibold tracking-wider">HỆ THỐNG HỌC LIỆU SỐ</span>
-        <span className="text-sm font-extrabold text-slate-800 uppercase tracking-tight">Trường THPT Phan Châu Trinh</span>
+        <span className="text-[10px] text-slate-450 font-extrabold tracking-widest uppercase leading-none font-display">HỆ THỐNG HỌC LIỆU SỐ</span>
+        <span className="text-sm font-black text-slate-850 uppercase tracking-tight font-display mt-0.5">Trường THPT Phan Châu Trinh</span>
       </div>
 
       {/* Global Search Interface */}

@@ -44,20 +44,20 @@ export default function LoginView({ onLoginSuccess }: LoginViewProps) {
   };
 
   return (
-    <div id="login-container" className="min-h-screen bg-slate-50 flex flex-col justify-center py-12 sm:px-6 lg:px-8 relative overflow-hidden">
+    <div id="login-container" className="min-h-screen bg-slate-50 flex flex-col justify-center py-12 sm:px-6 lg:px-8 relative overflow-hidden font-sans">
       {/* Visual background flourishes */}
-      <div className="absolute top-0 left-0 w-96 h-96 bg-blue-100 rounded-full filter blur-3xl opacity-50 -translate-x-1/2 -translate-y-1/2"></div>
-      <div className="absolute bottom-0 right-0 w-96 h-96 bg-teal-100 rounded-full filter blur-3xl opacity-50 translate-x-1/2 translate-y-1/2"></div>
+      <div className="absolute top-0 left-0 w-112 h-112 bg-blue-150 rounded-full filter blur-3xl opacity-40 -translate-x-1/2 -translate-y-1/2"></div>
+      <div className="absolute bottom-0 right-0 w-112 h-112 bg-teal-150 rounded-full filter blur-3xl opacity-40 translate-x-1/2 translate-y-1/2"></div>
 
       <div className="sm:mx-auto sm:w-full sm:max-w-md relative z-10 text-center">
-        <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-600 text-white shadow-lg shadow-blue-500/20">
-          <BookOpen className="h-8 w-8" />
+        <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-600 text-white shadow-xl shadow-blue-500/30">
+          <BookOpen className="h-9 w-9" />
         </div>
-        <h2 className="mt-6 text-center text-3xl font-extrabold tracking-tight text-slate-900">
+        <h2 className="mt-6 text-center text-3xl font-black tracking-tight font-display bg-gradient-to-r from-slate-900 via-blue-900 to-indigo-900 bg-clip-text text-transparent">
           THƯ VIỆN HỌC LIỆU TIN HỌC
         </h2>
-        <p className="mt-2 text-center text-sm text-slate-600 font-medium tracking-wide">
-          Hệ thống Quản lý và Chia sẻ Đồ dùng dạy học THPT
+        <p className="mt-2 text-center text-sm text-slate-500 font-bold tracking-wide">
+          Hệ thống Quản lý và Chia sẻ Đồ dùng giảng dạy THPT
         </p>
       </div>
 
