@@ -1,0 +1,6 @@
+{
+  "name": "Thư viện học liệu Tin học",
+  "description": "Hệ thống quản lý, phân loại và chia sẻ học liệu Tin học 10, 11, 12 chuyên nghiệp dành cho giáo viên và học sinh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
